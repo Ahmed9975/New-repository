@@ -1,0 +1,43 @@
+from enum import Enum
+
+class ResponseSignal(Enum):
+
+    FILE_VALIDATED_SUCCESS = "file_validate_successfully"
+    FILE_TYPE_NOT_SUPPORTED = "file_type_not_supported"
+    FILE_SIZE_EXCEEDED = "file_size_exceeded"
+    FILE_UPLOAD_SUCCESS = "file_upload_success"
+    FILE_UPLOAD_FAILED = "file_upload_failed"
+    PROCESSING_SUCCESS = "processing_success"
+    PROCESSING_FAILED = "processing_failed"
+    NO_FILES_ERROR = "not_found_files"
+    FILE_ID_ERROR = "no_file_found_with_this_id"
+    PROJECT_NOT_FOUND_ERROR = "project_not_found"
+    INSERT_INTO_VECTORDB_ERROR = "insert_into_vectordb_error"
+    INSERT_INTO_VECTORDB_SUCCESS = "insert_into_vectordb_success"
+    VECTORDB_COLLECTION_RETRIEVED = "vectordb_collection_retrieved"
+    VECTORDB_SEARCH_ERROR = "vectordb_search_error"
+    VECTORDB_SEARCH_SUCCESS = "vectordb_search_success"
+    RAG_ANSWER_ERROR = "rag_answer_error"
+    RAG_ANSWER_SUCCESS = "rag_answer_success"
+
+    # Secretary AI signals
+    QUERY_SAVED = "query_saved"
+    QUERY_CLASSIFIED = "query_classified"
+    GMAIL_SEARCH_SUCCESS = "gmail_search_success"
+    GMAIL_SEARCH_ERROR = "gmail_search_error"
+    GMAIL_SEND_SUCCESS = "gmail_send_success"
+    GMAIL_SEND_ERROR = "gmail_send_error"
+    EMAIL_SUMMARIZED = "email_summarized"
+    CALENDAR_EVENT_CREATED = "calendar_event_created"
+    CALENDAR_EVENT_ERROR = "calendar_event_error"
+    REMINDER_CREATED = "reminder_created"
+    REMINDER_ERROR = "reminder_error"
+    AGENT_RESPONSE_SUCCESS = "agent_response_success"
+    AGENT_RESPONSE_ERROR = "agent_response_error"
+    NO_INFORMATION_FOUND = "no_information_found"
+
+    # Auth signals
+    AUTH_REGISTER_SUCCESS = "auth_register_success"
+    AUTH_LOGIN_SUCCESS = "auth_login_success"
+    AUTH_LOGIN_FAILED = "auth_login_failed"
+    AUTH_TOKEN_INVALID = "auth_token_invalid"

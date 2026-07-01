@@ -1,0 +1,85 @@
+# ==============================
+# Python / Backend
+# ==============================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.pytest_cache/
+coverage.xml
+
+# mypy / pytype / Pyre
+.mypy_cache/
+.dmypy.json
+.pytype/
+.pyre/
+
+# ==============================
+# Node.js / Frontend
+# ==============================
+
+node_modules/
+rag-frontend/dist/
+
+# ==============================
+# Environment & Secrets
+# ==============================
+
+.env
+*.env
+!.env.example
+src/credentials.json
+src/token.json
+src/calendar_token.json
+
+# ==============================
+# Docker
+# ==============================
+
+docker/mongodb/
+
+# ==============================
+# IDE & OS
+# ==============================
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Misc
+# ==============================
+
+*.log
+*.tmp
+*.bak
+*.swp
+me_EX.txt
